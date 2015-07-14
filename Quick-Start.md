@@ -16,7 +16,7 @@ first running of vagrant up command will prepare complete virtual machine with:
 * installed ready for use redis server in cluster mode with 3 nodes
 * builded cpp-hiredis-cluster examples which you can run
 
-Now you can connect and run examples on virtual machine with [Usage](##Usage) step
+Now you can connect and run examples on virtual machine with [Usage](#Usage) step
 
 ## Usage
 This part describes how to connect to virtual machine and run the examples of cpp-hiredis-cluster library
