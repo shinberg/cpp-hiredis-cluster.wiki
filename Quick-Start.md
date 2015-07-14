@@ -2,6 +2,7 @@
 This document describes how to use vagrant to make virtual machine with ready to use redis cluster and cpp-hiredis-cluster with just a few commands
 ## Initial Steps
 This part describes how to install and make first initialization of virtual machine to run examples
+
 1. Install [vagrant](http://docs.vagrantup.com/v2/installation/) in order to be able to run virtual machine
 2. Clone cpp-hiredis-cluster library and cd to its folder
 ~~~bash
