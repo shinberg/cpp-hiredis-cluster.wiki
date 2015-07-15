@@ -3,13 +3,13 @@ This document describes how to use vagrant to make virtual machine with ready to
 ## Initial Steps
 This part describes how to install and make first initialization of virtual machine to run examples
 
-1. Install [vagrant](http://docs.vagrantup.com/v2/installation/) in order to be able to run virtual machine
-2. Clone cpp-hiredis-cluster library and cd to its folder
+* Install [vagrant](http://docs.vagrantup.com/v2/installation/) in order to be able to run virtual machine
+* Clone cpp-hiredis-cluster library and cd to its folder
 ~~~bash
 git clone git@github.com:shinberg/cpp-hiredis-cluster.git
 cd cpp-hiredis-cluster/
 ~~~
-3. Run vagrant up command to initialize and start virtual machine
+* Run vagrant up command to initialize and start virtual machine
 ~~~bash
 vagrant up
 ~~~
@@ -21,11 +21,11 @@ Now you can connect and run examples on virtual machine with **Usage** step
 
 ## Usage
 This part describes how to connect to virtual machine and run the examples of cpp-hiredis-cluster library
-4. run vagrant ssh from cpp-hiredis-cluster directory
+* run vagrant ssh from cpp-hiredis-cluster directory
 ~~~bash
 vagrant ssh
 ~~~
-5. after ssh logins you can run examples from ~/build/bin directory insinde the vm, for example:
+* after ssh logins you can run examples from ~/build/bin directory insinde the vm, for example:
 ~~~bash
 ~/build/bin/sync
 ~~~
@@ -34,7 +34,7 @@ the output of example must be
  Reply to SET FOO BAR 
 OK
 ~~~
-6. you can change the source code of examples on your **host machine** and rebuild the examples from build directory on **guest machine**
+* you can change the source code of examples on your **host machine** and rebuild the examples from build directory on **guest machine**
 ~~~bash
 cd build
 make
